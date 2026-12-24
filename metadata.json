@@ -1,0 +1,6 @@
+{
+  "name": "Jagoan Langit — Adu Layangan Nusantara",
+  "description": "Game adu layangan Nusantara dengan mekanik tarik-ulur gelasan, sweet spot ketegangan, pilihan suasana langit, tingkat kesulitan lawan, dan motif layangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
